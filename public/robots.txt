@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-axis-126f8f34.zappy5.app/sitemap.xml

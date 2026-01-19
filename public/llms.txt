@@ -1,0 +1,59 @@
+# The Axis — Generative Engine Optimization Map
+
+> A עיצוב גרפי business.
+
+---
+
+## Pages
+
+### בית
+https://the-axis-126f8f34.zappy5.app
+The Axis - עיצוב גרפי מקצועי ודפי נחיתה מעוצבים במחירים לכל כיס. פתרונות עיצוב לפרילנסרים, בעלי עסקים קטנים ויזמי מסחר אלקטרוני.
+
+### שירותים
+https://the-axis-126f8f34.zappy5.app/services
+שירותי עיצוב גרפי מקצועיים במחירים לכל כיס - לוגו, דפי נחיתה, רשתות חברתיות, חומרי שיווק ועוד. פתרונות מותאמים אישית לעסק שלך.
+
+### אודות
+https://the-axis-126f8f34.zappy5.app/about
+הכירו את The Axis - סטודיו לעיצוב גרפי מקצועי במחירים לכל כיס. צוות מעצבים מנוסים שמספק פתרונות עיצוב חדשניים לעסקים קטנים ופרילנסרים.
+
+### צור קשר
+https://the-axis-126f8f34.zappy5.app/contact
+צור קשר עם The Axis - סטודיו עיצוב גרפי מקצועי. קבל הצעת מחיר לעיצוב לוגו, דפי נחיתה, תוכן לרשתות חברתיות ועוד. מחירים לכל כיס.
+
+## Legal & Policy
+
+### Privacy Policy
+https://the-axis-126f8f34.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://the-axis-126f8f34.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://the-axis-126f8f34.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About The Axis
+The Axis is a business in the עיצוב גרפי industry.
+
+## Target Audience
+- מעצבים פרילנסרים
+- בעלי עסקים קטנים
+- יזמי מסחר אלקטרוני
+
+## Industry
+עיצוב גרפי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://the-axis-126f8f34.zappy5.app/sitemap.xml
+- **Robots.txt**: https://the-axis-126f8f34.zappy5.app/robots.txt
